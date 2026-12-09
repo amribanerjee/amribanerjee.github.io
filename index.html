@@ -10,11 +10,11 @@
   <style>
     :root {
       --bg: #f4f3ef;
+      --surface: #eceae3;
       --ink: #141413;
       --muted: #5c5b57;
       --rule: #d6d4cc;
       --accent: #1d4ed8;
-      --heat: #c83e2b;
     }
 
     * {
@@ -237,13 +237,65 @@
       color: var(--muted);
     }
 
-    .pub-links a {
+    .pub-links a,
+    .bibtex-toggle {
       color: var(--accent);
+      border: 0;
       border-bottom: 1px solid transparent;
+      background: transparent;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      padding: 0;
     }
 
-    .pub-links a:hover {
+    .pub-links a:hover,
+    .bibtex-toggle:hover,
+    .bibtex-toggle[aria-expanded="true"] {
       border-color: var(--accent);
+    }
+
+    .bibtex-box {
+      display: none;
+      position: relative;
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 14px 16px;
+    }
+
+    .bibtex-box.open {
+      display: block;
+    }
+
+    .bibtex-code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+      padding-right: 60px;
+    }
+
+    .copy-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      padding: 3px 8px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      color: var(--ink);
+      border-color: var(--ink);
     }
 
     .row-list {
@@ -303,79 +355,6 @@
       display: block;
     }
 
-    .globe-wrap {
-      display: grid;
-      grid-template-columns: 260px 1fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    .globe-stage {
-      width: 260px;
-      height: 260px;
-      position: relative;
-      cursor: grab;
-    }
-
-    .globe-stage:active {
-      cursor: grabbing;
-    }
-
-    .globe-stage canvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-
-    .visit-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .visit-total {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 12px;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .visit-total strong {
-      color: var(--ink);
-    }
-
-    .visit-rows {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .visit-row {
-      display: grid;
-      grid-template-columns: 1fr 70px 38px;
-      gap: 12px;
-      align-items: center;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 12px;
-    }
-
-    .visit-bar-track {
-      height: 4px;
-      background: var(--rule);
-      width: 100%;
-    }
-
-    .visit-bar-fill {
-      height: 100%;
-      background: var(--heat);
-    }
-
-    .visit-count {
-      text-align: right;
-      color: var(--muted);
-    }
-
     .footer {
       font-family: 'IBM Plex Mono', monospace;
       font-size: 11px;
@@ -398,11 +377,6 @@
       .row-item {
         grid-template-columns: 1fr;
         gap: 4px;
-      }
-
-      .globe-wrap {
-        grid-template-columns: 1fr;
-        justify-items: start;
       }
     }
   </style>
@@ -464,8 +438,19 @@
                 <span class="pub-venue">VerifyAgents, NeurIPS 2026</span>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2608.26189" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=dCD5zp1pLV" target="_blank" rel="noopener">OpenReview</a>
+                  <a href="https://openreview.net/forum?id=dCD5zp1pLV" target="_blank" rel="noopener">OpenReview</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@inproceedings{noorain2026invocation,
+  title={Invocation-Level Reliability of Tool-Using Agents},
+  author={Noorain, Afiya and Mohanty, Subhranshu and Banerjee, Amritesh and Dasgupta, Abhijit},
+  booktitle={NeurIPS Workshop on Who Verifies the Agents? (VerifyAgents)},
+  year={2026},
+  url={https://openreview.net/forum?id=dCD5zp1pLV}
+}</pre>
               </div>
             </div>
           </article>
@@ -479,8 +464,19 @@
                 <span class="pub-venue">IEEE BHI 2026</span>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2610.01512" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=eoZ0OwDoVC" target="_blank" rel="noopener">OpenReview</a>
+                  <a href="https://openreview.net/forum?id=eoZ0OwDoVC" target="_blank" rel="noopener">OpenReview</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@inproceedings{banerjee2026voxelsynth3d,
+  title={VoxelSynth3D: Interpretable Volumetric Image-Domain Metal Artifact Reduction with a Paired Synthetic CLINIC Benchmark},
+  author={Banerjee, Amritesh and Basit, Abdul and Joseph, R. R. and Innan, Nouhaila and Shafique, Muhammad},
+  booktitle={IEEE EMBS International Conference on Biomedical and Health Informatics (BHI)},
+  year={2026},
+  url={https://openreview.net/forum?id=eoZ0OwDoVC}
+}</pre>
               </div>
             </div>
           </article>
@@ -494,8 +490,19 @@
                 <span class="pub-venue">AIMS Workshop, COLM 2026; IEEE MIT URTC 2026</span>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2608.13598" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=oQjKsq1NhH" target="_blank" rel="noopener">OpenReview</a>
+                  <a href="https://openreview.net/forum?id=oQjKsq1NhH" target="_blank" rel="noopener">OpenReview</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@inproceedings{raichura2026measuring,
+  title={Measuring Cross-Task Behavioral Consistency in Language Model Agents},
+  author={Raichura, Pranil and Banerjee, Amritesh},
+  booktitle={COLM Workshop on AI Measurement Science (AIMS) and IEEE MIT URTC},
+  year={2026},
+  url={https://openreview.net/forum?id=oQjKsq1NhH}
+}</pre>
               </div>
             </div>
           </article>
@@ -508,8 +515,19 @@
               <div class="pub-meta">
                 <span class="pub-venue">arXiv Preprint (cs.MA / cs.AI), 2026</span>
                 <span class="pub-links">
-                  <a href="https://arxiv.org/abs/2607.22758" target="_blank" rel="noopener">Paper</a>
+                  <a href="https://arxiv.org/abs/2607.22758" target="_blank" rel="noopener">Paper</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@article{banerjee2026spectral,
+  title={Spectral Dynamics of Semantic Drift in Clinical Multi-Agent Language Model Networks},
+  author={Banerjee, Amritesh},
+  journal={arXiv preprint arXiv:2607.22758},
+  year={2026},
+  url={https://arxiv.org/abs/2607.22758}
+}</pre>
               </div>
             </div>
           </article>
@@ -522,8 +540,19 @@
               <div class="pub-meta">
                 <span class="pub-venue">The Convergence Journal, 2026</span>
                 <span class="pub-links">
-                  <a href="https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/" target="_blank" rel="noopener">Paper</a>
+                  <a href="https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/" target="_blank" rel="noopener">Paper</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@article{banerjee2026semantic,
+  title={Semantic Polarization in U.S. Politics: A Computational Analysis of Republican and Democratic Speeches},
+  author={Banerjee, Amritesh and Joneja, Bhuvi},
+  journal={The Convergence Journal},
+  year={2026},
+  url={https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/}
+}</pre>
               </div>
             </div>
           </article>
@@ -536,8 +565,19 @@
               <div class="pub-meta">
                 <span class="pub-venue">Researchory, 2025</span>
                 <span class="pub-links">
-                  <a href="https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf" target="_blank" rel="noopener">Paper</a>
+                  <a href="https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf" target="_blank" rel="noopener">Paper</a> /
+                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
                 </span>
+              </div>
+              <div class="bibtex-box">
+                <button type="button" class="copy-btn">Copy</button>
+                <pre class="bibtex-code">@article{banerjee2025ct,
+  title={Python-Driven CT Scan Image Refinement},
+  author={Banerjee, Amritesh and Roplekar, Sudeep},
+  journal={Researchory},
+  year={2025},
+  url={https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf}
+}</pre>
               </div>
             </div>
           </article>
@@ -553,7 +593,7 @@
           <div class="row-item">
             <div class="row-date">Sep 2026 - Present</div>
             <div class="row-main">
-              <strong>Research Intern, <a href="#bionlp-lab" target="_blank" rel="noopener">BioNLP Lab</a></strong>
+              <strong>Research Intern, <a href="https://bio-nlp.github.io/" target="_blank" rel="noopener">BioNLP Lab</a></strong>
               <div class="row-sub">University of Massachusetts Amherst (Advisors: Dr. Hong Yu, Rohan Pandey)</div>
             </div>
           </div>
@@ -561,7 +601,7 @@
           <div class="row-item">
             <div class="row-date">Feb 2026 - Nov 2026</div>
             <div class="row-main">
-              <strong>Research Intern, <a href="#ebrain-lab" target="_blank" rel="noopener">eBrain Lab</a></strong>
+              <strong>Research Intern, <a href="https://ebrain4everyone.com/" target="_blank" rel="noopener">eBrain Lab</a></strong>
               <div class="row-sub">New York University Abu Dhabi (Advisors: Dr. Muhammad Shafique, Dr. Nouhaila Innan)</div>
             </div>
           </div>
@@ -586,7 +626,23 @@
 
       <section>
         <div class="section-head">
-          <h2 class="section-title">05 / Honors &amp; Awards</h2>
+          <h2 class="section-title">05 / Academic Service</h2>
+        </div>
+
+        <div class="row-list">
+          <div class="row-item">
+            <div class="row-date">2026</div>
+            <div class="row-main">
+              <strong>Program Committee / Reviewer</strong>
+              <div class="row-sub">Who Verifies the Agents? Workshop, NeurIPS 2026</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2 class="section-title">06 / Honors &amp; Awards</h2>
         </div>
 
         <div class="row-list">
@@ -610,7 +666,7 @@
 
       <section>
         <div class="section-head">
-          <h2 class="section-title">06 / Books</h2>
+          <h2 class="section-title">07 / Books</h2>
         </div>
 
         <div class="book-card">
@@ -624,156 +680,36 @@
         </div>
       </section>
 
-      <section>
-        <div class="section-head">
-          <h2 class="section-title">07 / Visitors</h2>
-          <span class="legend">Drag globe to rotate</span>
-        </div>
-
-        <div class="globe-wrap">
-          <div class="globe-stage" id="globe-stage">
-            <canvas id="visitor-globe" width="520" height="520"></canvas>
-          </div>
-          <div class="visit-panel">
-            <div class="visit-total">Recorded visits: <strong id="visit-total-count">0</strong></div>
-            <div class="visit-rows" id="visit-rows"></div>
-          </div>
-        </div>
-      </section>
-
       <footer class="footer">
         &copy; 2026 Amritesh Banerjee
       </footer>
     </main>
   </div>
 
-  <script type="module">
-    import createGlobe from 'https://esm.sh/cobe@0.6.3';
-
-    const VISIT_API = '';
-    const STORAGE_KEY = 'amri_visitor_heatmap_v1';
-
-    let points = [];
-    let markers = [];
-    let phi = 1.2;
-    let pointerInteracting = null;
-    let pointerInteractionMovement = 0;
-
-    const canvas = document.getElementById('visitor-globe');
-    const stage = document.getElementById('globe-stage');
-    const rowsEl = document.getElementById('visit-rows');
-    const totalEl = document.getElementById('visit-total-count');
-
-    function rebuildVisuals() {
-      const sorted = [...points].sort((a, b) => b.count - a.count);
-      const total = sorted.reduce((acc, item) => acc + item.count, 0);
-      const maxCount = sorted.length > 0 ? sorted[0].count : 1;
-
-      totalEl.textContent = String(total);
-
-      markers = sorted.map((item) => {
-        const ratio = Math.log1p(item.count) / Math.log1p(maxCount);
-        const size = 0.035 + ratio * 0.085;
-        return {
-          location: [item.lat, item.lng],
-          size
-        };
+  <script>
+    document.querySelectorAll('.bibtex-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.pub-item');
+        const box = item.querySelector('.bibtex-box');
+        const isOpen = box.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
       });
+    });
 
-      rowsEl.innerHTML = sorted.slice(0, 6).map((item) => {
-        const pct = Math.max(8, Math.round((item.count / maxCount) * 100));
-        return `
-          <div class="visit-row">
-            <span>${item.label}</span>
-            <div class="visit-bar-track"><div class="visit-bar-fill" style="width:${pct}%"></div></div>
-            <span class="visit-count">${item.count}</span>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function upsertLocal(label, lat, lng) {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-      const existing = saved.find((p) => p.label === label);
-      if (existing) {
-        existing.count += 1;
-      } else {
-        saved.push({ label, lat, lng, count: 1 });
-      }
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-      return saved;
-    }
-
-    async function syncVisits() {
-      if (VISIT_API) {
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const code = btn.closest('.bibtex-box').querySelector('.bibtex-code').textContent;
         try {
-          const res = await fetch(VISIT_API, { method: 'POST' });
-          if (res.ok) {
-            points = await res.json();
-            rebuildVisuals();
-            return;
-          }
-        } catch (err) {}
-      }
-
-      try {
-        const geoRes = await fetch('https://ipapi.co/json/');
-        if (geoRes.ok) {
-          const geo = await geoRes.json();
-          if (geo.latitude && geo.longitude) {
-            const label = [geo.city, geo.country_code].filter(Boolean).join(', ') || 'Unknown';
-            points = upsertLocal(label, Number(geo.latitude), Number(geo.longitude));
-            rebuildVisuals();
-            return;
-          }
+          await navigator.clipboard.writeText(code);
+          btn.textContent = 'Copied';
+          setTimeout(() => {
+            btn.textContent = 'Copy';
+          }, 1500);
+        } catch (err) {
+          btn.textContent = 'Failed';
         }
-      } catch (err) {}
-
-      points = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-      if (points.length === 0) {
-        points = [{ label: 'Amherst, US', lat: 42.3732, lng: -72.5199, count: 1 }];
-      }
-      rebuildVisuals();
-    }
-
-    createGlobe(canvas, {
-      devicePixelRatio: 2,
-      width: 520,
-      height: 520,
-      phi: 1.2,
-      theta: 0.25,
-      dark: 0,
-      diffuse: 1.2,
-      mapSamples: 16000,
-      mapBrightness: 6,
-      baseColor: [0.96, 0.95, 0.93],
-      markerColor: [0.78, 0.24, 0.17],
-      glowColor: [0.94, 0.93, 0.90],
-      markers: [],
-      onRender: (state) => {
-        if (pointerInteracting === null) {
-          phi += 0.004;
-        }
-        state.phi = phi + pointerInteractionMovement / 120;
-        state.markers = markers;
-      }
+      });
     });
-
-    stage.addEventListener('pointerdown', (e) => {
-      pointerInteracting = e.clientX - pointerInteractionMovement;
-    });
-
-    window.addEventListener('pointerup', () => {
-      pointerInteracting = null;
-    });
-
-    window.addEventListener('pointermove', (e) => {
-      if (pointerInteracting !== null) {
-        pointerInteractionMovement = e.clientX - pointerInteracting;
-      }
-    });
-
-    syncVisits();
   </script>
 </body>
 </html>
