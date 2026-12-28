@@ -174,6 +174,27 @@
       border-color: var(--accent);
     }
 
+    .pub-years {
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .pub-year-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pub-year {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.06em;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--rule-strong);
+    }
+
     .pub-list {
       display: flex;
       flex-direction: column;
@@ -185,10 +206,6 @@
       gap: 16px;
       padding: 20px 0;
       border-bottom: 1px solid var(--rule);
-    }
-
-    .pub-item:first-child {
-      padding-top: 0;
     }
 
     .pub-idx {
@@ -449,224 +466,239 @@
           <span class="legend">* Equal contribution &nbsp;/&nbsp; † Corresponding</span>
         </div>
 
-        <div class="pub-list">
-          <article class="pub-item">
-            <div class="pub-idx">01</div>
-            <div>
-              <h3 class="pub-title">Words Before Worlds: Benchmarking CT Report-to-Observation Pipelines for Medical World Models</h3>
-              <p class="pub-authors"><strong>Banerjee, A.</strong>, Gattikoppula, N. R., Dasgupta, A.†</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
-                </div>
-                <span class="pub-links">
-                  Preprint forthcoming /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@inproceedings{banerjee2027words,
+        <div class="pub-years">
+          <div class="pub-year-group">
+            <h3 class="pub-year">2027</h3>
+            <div class="pub-list">
+              <article class="pub-item">
+                <div class="pub-idx">01</div>
+                <div>
+                  <h4 class="pub-title">Words Before Worlds: Benchmarking CT Report-to-Observation Pipelines for Medical World Models</h4>
+                  <p class="pub-authors"><strong>Banerjee, A.</strong>, Gattikoppula, N. R., Dasgupta, A.†</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
+                    </div>
+                    <span class="pub-links">
+                      Preprint forthcoming /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@inproceedings{banerjee2027words,
   title={Words Before Worlds: Benchmarking CT Report-to-Observation Pipelines for Medical World Models},
   author={Banerjee, Amritesh and Gattikoppula, Naman Reddy and Dasgupta, Abhijit},
   booktitle={The First Workshop on Medical World Models (MedWM), AAAI},
   year={2027}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">02</div>
-            <div>
-              <h3 class="pub-title">ClinDrift: Transactional Admission of Text-Derived Updates to Medical World Models</h3>
-              <p class="pub-authors">Gattikoppula, N. R., <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  Preprint forthcoming /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@inproceedings{gattikoppula2027clindrift,
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-idx">02</div>
+                <div>
+                  <h4 class="pub-title">ClinDrift: Transactional Admission of Text-Derived Updates to Medical World Models</h4>
+                  <p class="pub-authors">Gattikoppula, N. R., <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
+                    </div>
+                    <span class="pub-links">
+                      Preprint forthcoming /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@inproceedings{gattikoppula2027clindrift,
   title={ClinDrift: Transactional Admission of Text-Derived Updates to Medical World Models},
   author={Gattikoppula, Naman Reddy and Banerjee, Amritesh and Dasgupta, Abhijit},
   booktitle={The First Workshop on Medical World Models (MedWM), AAAI},
   year={2027}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">03</div>
-            <div>
-              <h3 class="pub-title">Invocation-Level Reliability of Tool-Using Agents</h3>
-              <p class="pub-authors">Noorain, A.*, Mohanty, S.*, <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge">VerifyAgents Workshop · NeurIPS 2026</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://arxiv.org/abs/2608.26189" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=dCD5zp1pLV" target="_blank" rel="noopener">OpenReview</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@inproceedings{noorain2026invocation,
+              </article>
+            </div>
+          </div>
+
+          <div class="pub-year-group">
+            <h3 class="pub-year">2026</h3>
+            <div class="pub-list">
+              <article class="pub-item">
+                <div class="pub-idx">03</div>
+                <div>
+                  <h4 class="pub-title">Invocation-Level Reliability of Tool-Using Agents</h4>
+                  <p class="pub-authors">Noorain, A.*, Mohanty, S.*, <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge">VerifyAgents Workshop · NeurIPS 2026</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://arxiv.org/abs/2608.26189" target="_blank" rel="noopener">Paper</a> /
+                      <a href="https://openreview.net/forum?id=dCD5zp1pLV" target="_blank" rel="noopener">OpenReview</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@inproceedings{noorain2026invocation,
   title={Invocation-Level Reliability of Tool-Using Agents},
   author={Noorain, Afiya and Mohanty, Subhranshu and Banerjee, Amritesh and Dasgupta, Abhijit},
   booktitle={NeurIPS Workshop on Who Verifies the Agents? (VerifyAgents)},
   year={2026},
   url={https://openreview.net/forum?id=dCD5zp1pLV}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">04</div>
-            <div>
-              <h3 class="pub-title">VoxelSynth3D: Interpretable Volumetric Image-Domain Metal Artifact Reduction with a Paired Synthetic CLINIC Benchmark</h3>
-              <p class="pub-authors"><strong>Banerjee, A.</strong>, Basit, A., Joseph, R. R., Innan, N., Shafique, M.</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge">IEEE BHI 2026</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://arxiv.org/abs/2610.01512" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=eoZ0OwDoVC" target="_blank" rel="noopener">OpenReview</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@inproceedings{banerjee2026voxelsynth3d,
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-idx">04</div>
+                <div>
+                  <h4 class="pub-title">VoxelSynth3D: Interpretable Volumetric Image-Domain Metal Artifact Reduction with a Paired Synthetic CLINIC Benchmark</h4>
+                  <p class="pub-authors"><strong>Banerjee, A.</strong>, Basit, A., Joseph, R. R., Innan, N., Shafique, M.</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge">IEEE BHI 2026</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://arxiv.org/abs/2610.01512" target="_blank" rel="noopener">Paper</a> /
+                      <a href="https://openreview.net/forum?id=eoZ0OwDoVC" target="_blank" rel="noopener">OpenReview</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@inproceedings{banerjee2026voxelsynth3d,
   title={VoxelSynth3D: Interpretable Volumetric Image-Domain Metal Artifact Reduction with a Paired Synthetic CLINIC Benchmark},
   author={Banerjee, Amritesh and Basit, Abdul and Joseph, R. R. and Innan, Nouhaila and Shafique, Muhammad},
   booktitle={IEEE EMBS International Conference on Biomedical and Health Informatics (BHI)},
   year={2026},
   url={https://openreview.net/forum?id=eoZ0OwDoVC}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">05</div>
-            <div>
-              <h3 class="pub-title">Measuring Cross-Task Behavioral Consistency in Language Model Agents</h3>
-              <p class="pub-authors">Raichura, P.*, <strong>Banerjee, A.</strong>*</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge">AIMS Workshop · COLM 2026</span>
-                  <span class="venue-badge">IEEE MIT URTC 2026</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://arxiv.org/abs/2608.13598" target="_blank" rel="noopener">Paper</a> /
-                  <a href="https://openreview.net/forum?id=oQjKsq1NhH" target="_blank" rel="noopener">OpenReview</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@inproceedings{raichura2026measuring,
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-idx">05</div>
+                <div>
+                  <h4 class="pub-title">Measuring Cross-Task Behavioral Consistency in Language Model Agents</h4>
+                  <p class="pub-authors">Raichura, P.*, <strong>Banerjee, A.</strong>*</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge">AIMS Workshop · COLM 2026</span>
+                      <span class="venue-badge">IEEE MIT URTC 2026</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://arxiv.org/abs/2608.13598" target="_blank" rel="noopener">Paper</a> /
+                      <a href="https://openreview.net/forum?id=oQjKsq1NhH" target="_blank" rel="noopener">OpenReview</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@inproceedings{raichura2026measuring,
   title={Measuring Cross-Task Behavioral Consistency in Language Model Agents},
   author={Raichura, Pranil and Banerjee, Amritesh},
   booktitle={COLM Workshop on AI Measurement Science (AIMS) and IEEE MIT URTC},
   year={2026},
   url={https://openreview.net/forum?id=oQjKsq1NhH}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">06</div>
-            <div>
-              <h3 class="pub-title">Spectral Dynamics of Semantic Drift in Clinical Multi-Agent Language Model Networks</h3>
-              <p class="pub-authors"><strong>Banerjee, A.</strong></p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge venue-badge--muted">arXiv Preprint · cs.MA / cs.AI · 2026</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://arxiv.org/abs/2607.22758" target="_blank" rel="noopener">Paper</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@article{banerjee2026spectral,
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-idx">06</div>
+                <div>
+                  <h4 class="pub-title">Spectral Dynamics of Semantic Drift in Clinical Multi-Agent Language Model Networks</h4>
+                  <p class="pub-authors"><strong>Banerjee, A.</strong></p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge venue-badge--muted">arXiv Preprint · cs.MA / cs.AI · 2026</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://arxiv.org/abs/2607.22758" target="_blank" rel="noopener">Paper</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@article{banerjee2026spectral,
   title={Spectral Dynamics of Semantic Drift in Clinical Multi-Agent Language Model Networks},
   author={Banerjee, Amritesh},
   journal={arXiv preprint arXiv:2607.22758},
   year={2026},
   url={https://arxiv.org/abs/2607.22758}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">07</div>
-            <div>
-              <h3 class="pub-title">Semantic Polarization in U.S. Politics: A Computational Analysis of Republican and Democratic Speeches</h3>
-              <p class="pub-authors"><strong>Banerjee, A.</strong>, Joneja, B.</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge venue-badge--muted">The Convergence Journal · 2026</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/" target="_blank" rel="noopener">Paper</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@article{banerjee2026semantic,
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-idx">07</div>
+                <div>
+                  <h4 class="pub-title">Semantic Polarization in U.S. Politics: A Computational Analysis of Republican and Democratic Speeches</h4>
+                  <p class="pub-authors"><strong>Banerjee, A.</strong>, Joneja, B.</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge venue-badge--muted">The Convergence Journal · 2026</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/" target="_blank" rel="noopener">Paper</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@article{banerjee2026semantic,
   title={Semantic Polarization in U.S. Politics: A Computational Analysis of Republican and Democratic Speeches},
   author={Banerjee, Amritesh and Joneja, Bhuvi},
   journal={The Convergence Journal},
   year={2026},
   url={https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/}
 }</pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-item">
-            <div class="pub-idx">08</div>
-            <div>
-              <h3 class="pub-title">Python-Driven CT Scan Image Refinement</h3>
-              <p class="pub-authors"><strong>Banerjee, A.</strong>*, Roplekar, S.*</p>
-              <div class="pub-meta">
-                <div class="pub-venues">
-                  <span class="venue-badge venue-badge--muted">Researchory · 2025</span>
+                  </div>
                 </div>
-                <span class="pub-links">
-                  <a href="https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf" target="_blank" rel="noopener">Paper</a> /
-                  <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
-                </span>
-              </div>
-              <div class="bibtex-box">
-                <button type="button" class="copy-btn">Copy</button>
-                <pre class="bibtex-code">@article{banerjee2025ct,
+              </article>
+            </div>
+          </div>
+
+          <div class="pub-year-group">
+            <h3 class="pub-year">2025</h3>
+            <div class="pub-list">
+              <article class="pub-item">
+                <div class="pub-idx">08</div>
+                <div>
+                  <h4 class="pub-title">Python-Driven CT Scan Image Refinement</h4>
+                  <p class="pub-authors"><strong>Banerjee, A.</strong>*, Roplekar, S.*</p>
+                  <div class="pub-meta">
+                    <div class="pub-venues">
+                      <span class="venue-badge venue-badge--muted">Researchory · 2025</span>
+                    </div>
+                    <span class="pub-links">
+                      <a href="https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf" target="_blank" rel="noopener">Paper</a> /
+                      <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
+                    </span>
+                  </div>
+                  <div class="bibtex-box">
+                    <button type="button" class="copy-btn">Copy</button>
+                    <pre class="bibtex-code">@article{banerjee2025ct,
   title={Python-Driven CT Scan Image Refinement},
   author={Banerjee, Amritesh and Roplekar, Sudeep},
   journal={Researchory},
   year={2025},
   url={https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf}
 }</pre>
-              </div>
+                  </div>
+                </div>
+              </article>
             </div>
-          </article>
+          </div>
         </div>
       </section>
 
