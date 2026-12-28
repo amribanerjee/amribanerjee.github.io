@@ -14,6 +14,7 @@
       --ink: #141413;
       --muted: #5c5b57;
       --rule: #d6d4cc;
+      --rule-strong: #b8b5aa;
       --accent: #1d4ed8;
     }
 
@@ -220,15 +221,35 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 12px;
-      margin-top: 8px;
+      margin-top: 10px;
     }
 
-    .pub-venue {
+    .pub-venues {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .venue-badge {
       font-family: 'IBM Plex Mono', monospace;
-      font-size: 12px;
+      font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1.3;
       color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--rule-strong);
+      padding: 3px 8px;
+      letter-spacing: 0.01em;
+    }
+
+    .venue-badge--muted {
+      font-weight: 400;
+      color: var(--muted);
+      background: transparent;
+      border-color: var(--rule);
     }
 
     .pub-links {
@@ -435,7 +456,9 @@
               <h3 class="pub-title">Words Before Worlds: Benchmarking CT Report-to-Observation Pipelines for Medical World Models</h3>
               <p class="pub-authors"><strong>Banerjee, A.</strong>, Gattikoppula, N. R., Dasgupta, A.†</p>
               <div class="pub-meta">
-                <span class="pub-venue">MedWM Workshop, AAAI 2027</span>
+                <div class="pub-venues">
+                  <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
+                </div>
                 <span class="pub-links">
                   Preprint forthcoming /
                   <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
@@ -459,7 +482,9 @@
               <h3 class="pub-title">ClinDrift: Transactional Admission of Text-Derived Updates to Medical World Models</h3>
               <p class="pub-authors">Gattikoppula, N. R., <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
               <div class="pub-meta">
-                <span class="pub-venue">MedWM Workshop, AAAI 2027</span>
+                <div class="pub-venues">
+                  <span class="venue-badge">MedWM Workshop · AAAI 2027</span>
+                </div>
                 <span class="pub-links">
                   Preprint forthcoming /
                   <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
@@ -483,7 +508,9 @@
               <h3 class="pub-title">Invocation-Level Reliability of Tool-Using Agents</h3>
               <p class="pub-authors">Noorain, A.*, Mohanty, S.*, <strong>Banerjee, A.</strong>, Dasgupta, A.†</p>
               <div class="pub-meta">
-                <span class="pub-venue">VerifyAgents Workshop, NeurIPS 2026</span>
+                <div class="pub-venues">
+                  <span class="venue-badge">VerifyAgents Workshop · NeurIPS 2026</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2608.26189" target="_blank" rel="noopener">Paper</a> /
                   <a href="https://openreview.net/forum?id=dCD5zp1pLV" target="_blank" rel="noopener">OpenReview</a> /
@@ -509,7 +536,9 @@
               <h3 class="pub-title">VoxelSynth3D: Interpretable Volumetric Image-Domain Metal Artifact Reduction with a Paired Synthetic CLINIC Benchmark</h3>
               <p class="pub-authors"><strong>Banerjee, A.</strong>, Basit, A., Joseph, R. R., Innan, N., Shafique, M.</p>
               <div class="pub-meta">
-                <span class="pub-venue">IEEE BHI 2026</span>
+                <div class="pub-venues">
+                  <span class="venue-badge">IEEE BHI 2026</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2610.01512" target="_blank" rel="noopener">Paper</a> /
                   <a href="https://openreview.net/forum?id=eoZ0OwDoVC" target="_blank" rel="noopener">OpenReview</a> /
@@ -535,7 +564,10 @@
               <h3 class="pub-title">Measuring Cross-Task Behavioral Consistency in Language Model Agents</h3>
               <p class="pub-authors">Raichura, P.*, <strong>Banerjee, A.</strong>*</p>
               <div class="pub-meta">
-                <span class="pub-venue">AIMS Workshop, COLM 2026; IEEE MIT URTC 2026</span>
+                <div class="pub-venues">
+                  <span class="venue-badge">AIMS Workshop · COLM 2026</span>
+                  <span class="venue-badge">IEEE MIT URTC 2026</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2608.13598" target="_blank" rel="noopener">Paper</a> /
                   <a href="https://openreview.net/forum?id=oQjKsq1NhH" target="_blank" rel="noopener">OpenReview</a> /
@@ -561,7 +593,9 @@
               <h3 class="pub-title">Spectral Dynamics of Semantic Drift in Clinical Multi-Agent Language Model Networks</h3>
               <p class="pub-authors"><strong>Banerjee, A.</strong></p>
               <div class="pub-meta">
-                <span class="pub-venue">arXiv Preprint (cs.MA / cs.AI), 2026</span>
+                <div class="pub-venues">
+                  <span class="venue-badge venue-badge--muted">arXiv Preprint · cs.MA / cs.AI · 2026</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://arxiv.org/abs/2607.22758" target="_blank" rel="noopener">Paper</a> /
                   <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
@@ -586,7 +620,9 @@
               <h3 class="pub-title">Semantic Polarization in U.S. Politics: A Computational Analysis of Republican and Democratic Speeches</h3>
               <p class="pub-authors"><strong>Banerjee, A.</strong>, Joneja, B.</p>
               <div class="pub-meta">
-                <span class="pub-venue">The Convergence Journal, 2026</span>
+                <div class="pub-venues">
+                  <span class="venue-badge venue-badge--muted">The Convergence Journal · 2026</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://theconvergencejournal.org/publication/semantic-polarization-in-us-politics-a-computational-analysis-of-republican-and-democratic-speeches/" target="_blank" rel="noopener">Paper</a> /
                   <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
@@ -611,7 +647,9 @@
               <h3 class="pub-title">Python-Driven CT Scan Image Refinement</h3>
               <p class="pub-authors"><strong>Banerjee, A.</strong>*, Roplekar, S.*</p>
               <div class="pub-meta">
-                <span class="pub-venue">Researchory, 2025</span>
+                <div class="pub-venues">
+                  <span class="venue-badge venue-badge--muted">Researchory · 2025</span>
+                </div>
                 <span class="pub-links">
                   <a href="https://www.researchory.com/wp-content/uploads/2025/09/Python-Driven-CT-Scan-Image-Refinement-1.pdf" target="_blank" rel="noopener">Paper</a> /
                   <button type="button" class="bibtex-toggle" aria-expanded="false">BibTeX</button>
